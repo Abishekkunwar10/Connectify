@@ -1,12 +1,5 @@
-#Configuration
-config/datatbase.php
-
-#VS Code
+config/database.php
 .vscode/
-
-#XAMPP/local files
 *.log
-
-#OS files
 .DS_Store
 Thumbs.db
