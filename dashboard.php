@@ -28,13 +28,16 @@ $username = $_SESSION['username'];
 
     <p>What would you like to do?</p>
 
-    <a href="#">My Profile</a>
+    <a href="profile.php">My Profile</a>
     <br><br>
 
-    <a href="#">Find Connections</a>
+    <a href="find_connections.php">Find Connections</a>
     <br><br>
 
-    <a href="#">My Requests</a>
+    <a href="my_requests.php">My Requests</a>
+    <br><br>
+
+    <a href="my_connections.php">My Connections</a>
     <br><br>
 
     <a href="#">Messages</a>
