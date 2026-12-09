@@ -40,7 +40,7 @@ $username = $_SESSION['username'];
     <a href="my_connections.php">My Connections</a>
     <br><br>
 
-    <a href="#">Messages</a>
+    <a href="messages.php">Messages</a>
     <br><br>
 
     <a href="logout.php">Logout</a>
