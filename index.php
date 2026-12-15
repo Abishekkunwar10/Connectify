@@ -3,6 +3,11 @@
 <head>
     <link rel="stylesheet" href="ds.css">
     <title>Connectify</title>
+    <style>
+        * {
+            color: rgb(46, 54, 121);
+        }
+    </style>
 </head>
 <body>
 
