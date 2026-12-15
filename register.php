@@ -10,6 +10,7 @@ if (isset($_POST['register'])) {
     $name = $_POST['name'];
     $email = $_POST['email'];
     $password = $_POST['password'];
+    $confirm_password = $_POST['confirm_password'];
 
     // Check if email already exists
     $check_sql = "SELECT id FROM users WHERE email = ?";
@@ -21,9 +22,13 @@ if (isset($_POST['register'])) {
 
     if ($check_result->num_rows > 0) {
 
-        $message = "An account with this email already exists.";
+    $message = "An account with this email already exists.";
 
-    } else {
+} elseif ($password !== $confirm_password) {
+
+    $message = "Passwords do not match.";
+
+} else {
 
         // Encrypt the password
         $hashed_password = password_hash($password, PASSWORD_DEFAULT);
