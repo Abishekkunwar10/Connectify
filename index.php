@@ -8,7 +8,7 @@
             color: rgb(46, 54, 121);
         }
     </style>
-</head>
+</head> 
 <body>
 
     <h1>Welcome to Connectify</h1>
