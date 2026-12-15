@@ -229,6 +229,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 </button>
     </div>
 </div>
+<button type="submit" class="login-btn">
+    Login
+</button>
 
         </form>
 
