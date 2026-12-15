@@ -1,3 +1,4 @@
+
 <?php
 
 require_once "config/database.php";
@@ -55,38 +56,220 @@ if (isset($_POST['register'])) {
 ?>
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>Connectify - Register</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register - Connectify</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f4f7fb;
+            padding: 20px;
+        }
+
+        .register-container {
+            width: 400px;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            text-align: center;
+            color: #2563eb;
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #2563eb;
+        }
+
+        .register-btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 7px;
+            background: #2563eb;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .register-btn:hover {
+            background: #1d4ed8;
+        }
+
+        .message {
+            padding: 10px;
+            margin-bottom: 18px;
+            text-align: center;
+            border-radius: 6px;
+            background: #fee2e2;
+            color: #b91c1c;
+        }
+
+        .login {
+            text-align: center;
+            margin-top: 20px;
+            color: #555;
+        }
+
+        .login a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .login a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+
 </head>
 
 <body>
 
-    <h2>Create Your Connectify Account</h2>
+    <div class="register-container">
 
-    <?php if ($message != ""): ?>
-        <p><?php echo $message; ?></p>
-    <?php endif; ?>
+        <h1 class="logo">Connectify</h1>
 
-    <form action="register.php" method="POST">
+        <p class="subtitle">
+            Create your account and connect with people
+            who share your interests.
+        </p>
 
-        <label>Full Name:</label><br>
-        <input type="text" name="name" required>
-        <br><br>
+        <?php if ($message != ""): ?>
 
-        <label>Email:</label><br>
-        <input type="email" name="email" required>
-        <br><br>
+            <div class="message">
+                <?php echo htmlspecialchars($message); ?>
+            </div>
 
-        <label>Password:</label><br>
-        <input type="password" name="password" required>
-        <br><br>
+        <?php endif; ?>
 
-        <button type="submit" name="register">
-            Register
-        </button>
+        <form action="register.php" method="POST">
 
-    </form>
+            <div class="form-group">
+
+                <label for="name">Full Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="email">Email</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="password">Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Create a password"
+                    required
+                >
+
+            </div>
+            <div class="form-group">
+    <label for="confirm_password">Confirm Password</label>
+
+    <input
+        type="password"
+        id="confirm_password"
+        name="confirm_password"
+        placeholder="Confirm your password"
+        required
+    >
+</div>
+
+            <button
+                type="submit"
+                name="register"
+                class="register-btn"
+            >
+                Create Account
+            </button>
+
+        </form>
+
+        <p class="login">
+
+            Already have an account?
+
+            <a href="login.php">
+                Login here
+            </a>
+
+        </p>
+
+    </div>
 
 </body>
+
 </html>
