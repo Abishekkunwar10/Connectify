@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <link rel="stylesheet" href="ds.css">
     <title>Connectify</title>
 </head>
 <body>
