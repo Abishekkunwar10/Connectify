@@ -55,6 +55,28 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <title>Login - Connectify</title>
 
     <style>
+        .password-box {
+    position: relative;
+    width: 100%;
+}
+
+
+.password-box input {
+    width: 100%;
+    padding-right: 45px;
+    box-sizing: border-box;
+}
+#togglePassword {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+}
+
 
         * {
             margin: 0;
@@ -190,21 +212,23 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 >
             </div>
 
-            <div class="form-group">
-                <label for="password">Password</label>
+    <div class="form-group">
+    <label for="password">Password</label>
 
-                <input
-                    type="password"
-                    id="password"
-                    name="password"
-                    placeholder="Enter your password"
-                    required
-                >
-            </div>
+    <div class="password-box">
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            required
+        >
 
-            <button type="submit" class="login-btn">
-                Login
-            </button>
+        <button type="button" id="togglePassword">
+    👁
+</button>
+    </div>
+</div>
 
         </form>
 
@@ -214,6 +238,22 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         </p>
 
     </div>
+
+    <script>
+    const password = document.getElementById("password");
+    const toggle = document.getElementById("togglePassword");
+
+    toggle.addEventListener("click", function () {
+        if (password.type === "password") {
+            password.type = "text";
+            toggle.textContent = "🙈";
+        } else {
+            password.type = "password";
+            toggle.textContent = "👁";
+        }
+    });
+    </script>
+
 
 </body>
 
