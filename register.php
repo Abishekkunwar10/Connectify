@@ -112,8 +112,8 @@ if (isset($_POST['register'])) {
 
         .form-group {
             margin-bottom: 18px;
-            
-        }
+}
+        
         .password-box {
     position: relative;
     width: 100%;
@@ -127,15 +127,18 @@ if (isset($_POST['register'])) {
 
 .toggle-password {
     position: absolute;
-    right: 12px;
+    right: 10px;
     top: 50%;
     transform: translateY(-50%);
+    z-index: 2;
     border: none;
     background: transparent;
     font-size: 18px;
     cursor: pointer;
+    color: #333;
+    display: block;
 }
-
+        
         label {
             display: block;
             margin-bottom: 7px;
@@ -250,35 +253,42 @@ if (isset($_POST['register'])) {
 
             </div>
 
-            <div class="form-group">
+           <!-- Password -->
+<div class="form-group">
+    <label for="password">Password</label>
 
-                <label for="password">Password</label>
+    <div class="password-box">
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Create a password"
+            required
+        >
 
-                <input
-                    type="password"
-                    id="password"
-                    name="password"
-                    placeholder="Create a password"
-                    required
-                >
-<button type="button" class="toggle-password" data-target="password">
+        <button type="button" class="toggle-password" data-target="password">
             👁
         </button>
-            </div>
+    </div>
+</div>
 
-            <div class="form-group">
+<!-- Confirm Password -->
+<div class="form-group">
     <label for="confirm_password">Confirm Password</label>
 
-    <input
-        type="password"
-        id="confirm_password"
-        name="confirm_password"
-        placeholder="Confirm your password"
-        required >
+    <div class="password-box">
+        <input
+            type="password"
+            id="confirm_password"
+            name="confirm_password"
+            placeholder="Confirm your password"
+            required
+        >
+
         <button type="button" class="toggle-password" data-target="confirm_password">
             👁
         </button>
-
+    </div>
 </div>
 
             <button
@@ -302,7 +312,24 @@ if (isset($_POST['register'])) {
         </p>
 
     </div>
+<script>
+const toggleButtons = document.querySelectorAll(".toggle-password");
 
+toggleButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+        const targetId = button.getAttribute("data-target");
+        const passwordInput = document.getElementById(targetId);
+
+        if (passwordInput.type === "password") {
+            passwordInput.type = "text";
+            button.textContent = "🙈";
+        } else {
+            passwordInput.type = "password";
+            button.textContent = "👁";
+        }
+    });
+});
+</script>
 </body>
 
 </html>
