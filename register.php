@@ -112,7 +112,29 @@ if (isset($_POST['register'])) {
 
         .form-group {
             margin-bottom: 18px;
+            
         }
+        .password-box {
+    position: relative;
+    width: 100%;
+}
+
+.password-box input {
+    width: 100%;
+    padding-right: 45px;
+    box-sizing: border-box;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+}
 
         label {
             display: block;
