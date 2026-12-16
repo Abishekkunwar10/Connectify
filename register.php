@@ -253,6 +253,9 @@ if (isset($_POST['register'])) {
         name="confirm_password"
         placeholder="Confirm your password"
         required >
+        <button type="button" class="toggle-password" data-target="confirm_password">
+            👁
+        </button>
 
 </div>
 
