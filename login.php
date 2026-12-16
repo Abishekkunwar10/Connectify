@@ -27,7 +27,17 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
             $_SESSION['user_id'] = $user['id'];
             $_SESSION['username'] = $user['name'];
+            
+            $user_id = $user['id'];
+$name = $user['name'];
+$email = $user['email'];
 
+$history_sql = "INSERT INTO login_history (user_id, name, email) VALUES (?, ?, ?)";
+
+$history_stmt = $conn->prepare($history_sql);
+$history_stmt->bind_param("iss", $user_id, $name, $email);
+$history_stmt->execute();
+$history_stmt->close();
             header("Location: dashboard.php");
             exit();
 
