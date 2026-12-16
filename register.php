@@ -71,6 +71,11 @@ if (isset($_POST['register'])) {
     <title>Register - Connectify</title>
 
     <style>
+        #password-strength {
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
 
         * {
             margin: 0;
@@ -265,6 +270,7 @@ if (isset($_POST['register'])) {
             placeholder="Create a password"
             required
         >
+        <div id="password-strength"></div>
 
         <button type="button" class="toggle-password" data-target="password">
             👁
@@ -328,6 +334,32 @@ toggleButtons.forEach(function (button) {
             button.textContent = "👁";
         }
     });
+});
+</script>
+<script>
+const passwordInput = document.getElementById("password");
+const strengthText = document.getElementById("password-strength");
+
+passwordInput.addEventListener("input", function () {
+
+    const password = passwordInput.value;
+
+    if (password.length === 0) {
+        strengthText.textContent = "";
+    }
+    else if (password.length < 6) {
+        strengthText.textContent = "Weak Password";
+        strengthText.style.color = "red";
+    }
+    else if (password.length < 10) {
+        strengthText.textContent = "Medium Password";
+        strengthText.style.color = "orange";
+    }
+    else {
+        strengthText.textContent = "Strong Password";
+        strengthText.style.color = "green";
+    }
+
 });
 </script>
 </body>
