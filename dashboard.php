@@ -1,12 +1,12 @@
 <?php
-/*session_start();
+session_start();
 
 // Check if user is logged in
 if (!isset($_SESSION['user_id'])) { 
      header("Location: login.php");
     exit();
 }
-$username = $_SESSION['username'];*/
+$username = $_SESSION['username'];
 ?>
 
 <!DOCTYPE html>
