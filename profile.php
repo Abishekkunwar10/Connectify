@@ -72,6 +72,75 @@ $conn->close();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Profile - Connectify</title>
+    <style>
+   /* Style the overall profile page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Style the profile form as a card */
+form {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Style the input fields and textarea */
+textarea,
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+/* Allow vertical resizing of the textarea */
+textarea {
+    resize: vertical;
+}
+
+/* Style the Save Profile button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Change button color when the mouse hovers over it */
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Center the profile page heading */
+h1 {
+    text-align: center;
+    color: #2563eb;
+    margin-top: 20px;
+}
+
+/* Center the welcome message */
+body > p {
+    text-align: center;
+    color: #555;
+    font-size: 16px;
+}
+</style>
 </head>
 <body>
 
