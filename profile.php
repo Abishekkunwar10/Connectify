@@ -140,6 +140,20 @@ body > p {
     color: #555;
     font-size: 16px;
 }
+/* Style the Back to Dashboard link */
+.back-dashboard {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Change link color when hovering */
+.back-dashboard:hover {
+    color: #1d4ed8;
+}
 </style>
 </head>
 <body>
@@ -190,7 +204,10 @@ body > p {
     </form>
 
     <br>
-    <a href="dashboard.php">Back to Dashboard</a>
+    <a href="dashboard.php" class="back-dashboard">
+    Back to Dashboard
+</a>
+</form>
 
 </body>
 </html>
