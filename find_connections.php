@@ -140,10 +140,16 @@ usort(
     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
     border-color: #93c5fd;
 }
-        .score {
-            color: #16803c;
-            font-weight: bold;
-        }
+        /* Style the similarity score */
+.score {
+    color: #15803d;
+    font-size: 16px;
+    font-weight: bold;
+    background: #dcfce7;
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: inline-block;
+}
 
         .interests {
             color: #555;
