@@ -160,6 +160,30 @@ usort(
     padding: 12px;
     border-radius: 8px;
 }
+/* Style shared interests */
+.shared-interests {
+    margin-top: 15px;
+    color: #334155;
+    line-height: 1.8;
+}
+
+/* Highlight common interests */
+.interest-tags {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Style empty shared interests message */
+.no-shared {
+    color: #94a3b8;
+    font-style: italic;
+    font-size: 14px;
+}
 
         a {
             color: #2563eb;
@@ -214,27 +238,29 @@ usort(
                     Similarity Score:
                     <?= number_format($user['score'], 2) ?>%
                 </p>
+<p class="interests">
+    <strong>Interests:</strong>
+    <?= htmlspecialchars($user['interests'] ?? '') ?>
+</p>
+                <p class="shared-interests">
+    <strong>Shared Interests:</strong>
 
-                <p class="interests">
-                    <strong>Interests:</strong>
-                    <?= htmlspecialchars($user['interests'] ?? '') ?>
-                </p>
+    <?php if (!empty($user['shared_interests'])): ?>
 
-                <p>
-                    <strong>Shared Interests:</strong>
+        <span class="interest-tags">
+            <?= htmlspecialchars(
+                implode(', ', $user['shared_interests'])
+            ) ?>
+        </span>
 
-                    <?php if (!empty($user['shared_interests'])): ?>
+    <?php else: ?>
 
-                        <?= htmlspecialchars(
-                            implode(', ', $user['shared_interests'])
-                        ) ?>
+        <span class="no-shared">
+            No shared interests yet.
+        </span>
 
-                    <?php else: ?>
-
-                        No shared interests yet.
-
-                    <?php endif; ?>
-                </p>
+    <?php endif; ?>
+</p>
 
 
                 <form action="send_request.php" method="POST">
