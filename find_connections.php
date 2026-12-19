@@ -151,9 +151,15 @@ usort(
     display: inline-block;
 }
 
-        .interests {
-            color: #555;
-        }
+       /* Style the user's interests */
+.interests {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.7;
+    background: #f1f5f9;
+    padding: 12px;
+    border-radius: 8px;
+}
 
         a {
             color: #2563eb;
