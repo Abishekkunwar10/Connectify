@@ -125,13 +125,21 @@ usort(
         }
 
         .user-card {
-            background: white;
-            padding: 20px;
-            margin: 18px 0;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
 
+/* Add a hover effect to the user card */
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+    border-color: #93c5fd;
+}
         .score {
             color: #16803c;
             font-weight: bold;
