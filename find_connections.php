@@ -153,6 +153,7 @@ usort(
 
        /* Style the user's interests */
 .interests {
+    margin-top: 15px;
     color: #475569;
     font-size: 15px;
     line-height: 1.7;
@@ -189,6 +190,25 @@ usort(
             color: #2563eb;
             text-decoration: none;
         }
+        /* Style the connection request button */
+.connect-btn {
+    background: #2563eb;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Add hover effect to the button */
+.connect-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
     </style>
 </head>
 
@@ -270,9 +290,9 @@ usort(
                         value="<?= (int) $user['id'] ?>"
                     >
 
-                    <button type="submit">
-                        Send Connection Request
-                    </button>
+                    <button type="submit" class="connect-btn">
+    Send Connection Request
+</button>
                 </form>
 
 
