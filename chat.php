@@ -169,7 +169,7 @@ $stmt->close();
         }
 
         button {
-            background: #2563eb;
+            background: #2658c4;
             color: white;
             border: none;
             padding: 12px 20px;
@@ -179,7 +179,7 @@ $stmt->close();
         }
 
         a {
-            color: #2563eb;
+            color: #4262a7;
             text-decoration: none;
         }
     </style>
