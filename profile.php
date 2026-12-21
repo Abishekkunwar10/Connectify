@@ -124,7 +124,7 @@ button {
 
 /* Change button color when the mouse hovers over it */
 button:hover {
-    background-color: #1d4ed8;
+    background-color: #1a46c0;
 }
 
 /* Center the profile page heading */
