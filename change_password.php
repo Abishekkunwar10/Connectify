@@ -162,6 +162,11 @@ a {
     text-decoration: none;
     font-weight: bold;
 }
+/* Change link color when hovering */
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
 
 
 </style>
