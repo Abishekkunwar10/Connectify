@@ -44,6 +44,7 @@ $username = $_SESSION['username'];
     
 
     <a href="logout.php" class="dashboard-btn">Logout</a>
+    <a href="change_password.php" class="dashboard-btn">Change password</a>
 </div>
 </body>
 </html>
