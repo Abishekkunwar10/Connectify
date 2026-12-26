@@ -86,6 +86,24 @@ mysqli_stmt_close($update_stmt);
           content="width=device-width, initial-scale=1.0">
 
     <title>Change Password - Connectify</title>
+    <style>
+/* Style the page background and default font */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+/* Style the main container */
+.container {
+    width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+</style>
 </head>
 
 <body>
