@@ -103,6 +103,20 @@ body {
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
+/* Style the page heading */
+h1 {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+/* Style form labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333333;
+    font-weight: bold;
+}
 </style>
 </head>
 
