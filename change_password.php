@@ -117,6 +117,16 @@ label {
     color: #333333;
     font-weight: bold;
 }
+/* Style password input fields */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
 </style>
 </head>
 
