@@ -144,6 +144,15 @@ button {
 button:hover {
     background-color: #0056b3;
 }
+/* Style success and error messages */
+.form-message {
+    text-align: center;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
 </style>
 </head>
 
