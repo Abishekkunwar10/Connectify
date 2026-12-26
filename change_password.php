@@ -127,6 +127,23 @@ input {
     box-sizing: border-box;
     font-size: 15px;
 }
+/* Style the change password button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Change button color when hovering */
+button:hover {
+    background-color: #0056b3;
+}
 </style>
 </head>
 
