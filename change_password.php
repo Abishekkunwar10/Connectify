@@ -167,6 +167,15 @@ a:hover {
     color: #0056b3;
     text-decoration: underline;
 }
+/* Make the container responsive on small screens */
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+        margin: 40px auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+}
 
 
 </style>
