@@ -153,6 +153,17 @@ button:hover {
     background-color: #e8f5e9;
     color: #2e7d32;
 }
+/* Style the dashboard link */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
 </style>
 </head>
 
